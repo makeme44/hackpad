@@ -2,7 +2,8 @@
 
 Its a keyboard with 4x4 set of keys two rotary encoders and a 128x32 oled display.
 
-<img width="571" height="597" alt="image" src="https://github.com/user-attachments/assets/83f6a574-75d2-4904-9f30-aacb168179a9" />
+<img width="928" height="723" alt="image" src="https://github.com/user-attachments/assets/e9023dcd-21ec-49b1-ac73-0dfb81915d40" />
+
 
 ## PCB
 
@@ -23,13 +24,16 @@ The cad file is split into two parts top and bottom the botom is built to hold t
 
 the top covers the pcb and holds the display which i will connect to the pcb with wires.
 
-<img width="582" height="458" alt="image" src="https://github.com/user-attachments/assets/ab795466-ebe4-4dd9-959a-9493632db1b3" />
+<img width="1035" height="726" alt="image" src="https://github.com/user-attachments/assets/119b34a5-f398-4a45-bd1a-a4fb585a17c8" />
 
-<img width="740" height="627" alt="image" src="https://github.com/user-attachments/assets/f782dc94-1972-4277-ad83-fb788e2545fd" />
+
+<img width="900" height="727" alt="image" src="https://github.com/user-attachments/assets/6d470074-282d-4071-a396-9500ce324c3d" />
+
 
 the knobs are for the rotary encoders they have my logo on them thats two Ms in 180 degrees of rotation between them and they are a bit taller because i like them tall
 
-<img width="596" height="718" alt="image" src="https://github.com/user-attachments/assets/692d6e2d-44ca-48f2-8146-b2bf59391f93" />
+<img width="779" height="706" alt="image" src="https://github.com/user-attachments/assets/ca4450d6-70c4-4ad0-aeed-d7d9d2e12296" />
+
 
 ### Bill of Materials (BOM):
 
