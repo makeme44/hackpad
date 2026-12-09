@@ -20,7 +20,8 @@ The cad file is split into two parts top and bottom the botom is built to hold t
 
 <img width="781" height="701" alt="image" src="https://github.com/user-attachments/assets/2f74982b-100a-4c2b-8927-4648fbe68f0e" />
 
-<img width="752" height="636" alt="image" src="https://github.com/user-attachments/assets/289f4d98-70b6-410f-900e-54691e5e4811" />
+<img width="854" height="614" alt="image" src="https://github.com/user-attachments/assets/23c6e639-2350-47c8-8515-5633de8df160" />
+
 
 the top covers the pcb and holds the display which i will connect to the pcb with wires.
 
